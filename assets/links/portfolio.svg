@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
+  <title id="title">Portfolio</title>
+  <defs>
+    <linearGradient id="base" x2=".35" y2="1">
+      <stop stop-color="#1c2a43"/>
+      <stop offset="1" stop-color="#101a2d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font: 600 16px system-ui, -apple-system, "Segoe UI", Arial, sans-serif }
+    .icon { transform: translate(-64px, 17px) scale(.94) }
+    .label { transform: translate(5px, 34px) }
+    .arrow { transform: translate(-30px, 22px) }
+    @media (max-width: 170px) {
+      text { font-size: 15px }
+      .icon { transform: translate(-59px, 18px) scale(.84) }
+      .label { transform: translate(3px, 33px) }
+      .arrow { transform: translate(-23px, 23px) scale(.85) }
+    }
+    @media (max-width: 140px) {
+      text { font-size: 13px }
+      .icon { transform: translate(-10px, 7px) scale(.84) }
+      .label { transform: translate(0, 45px) }
+      .arrow { transform: translate(-16px, 9px) scale(.65) }
+    }
+    @media (max-width: 74px) {
+      text { font-size: 11.7px }
+      .arrow { transform: translate(-13px, 8px) scale(.55) }
+    }
+    @media (max-width: 64px) { text { font-size: 10px } }
+  </style>
+  <rect x="1%" y="2" width="98%" height="52" rx="12" fill="url(#base)" stroke="#79e4d6" stroke-opacity=".6"/>
+  <svg x="50%" overflow="visible">
+    <g class="icon"><g stroke="#79e4d6" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10.5"/><ellipse cx="12" cy="12" rx="4.6" ry="10.5"/><path d="M2 12h20"/></g></g>
+    <text class="label" text-anchor="middle" fill="#f0f6ff">Portfolio</text>
+  </svg>
+  <svg x="100%" overflow="visible">
+    <path class="arrow" d="M0 12 12 0M1 0h11v11" stroke="#79e4d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>
+</svg>

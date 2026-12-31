@@ -1,62 +1,41 @@
-# Hi, I'm Moshe! 👋🏻
+[![Moshe Shtaygrud — AI Engineer](./assets/profile.svg)](https://moshe-shtaygrud.com/)
 
-[![Portfolio](https://img.shields.io/badge/🌟_My_Portfolio-FF6C37?style=for-the-badge&logo=netlify&logoColor=white)](https://moshe-shtaygrud.com/)
+<p align="center">
+  <a href="https://moshe-shtaygrud.com/"><img src="./assets/links/portfolio.svg" width="23%" height="56" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mosheshtaygrud/"><img src="./assets/links/linkedin.svg" width="23%" height="56" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/mosheking/"><img src="./assets/links/leetcode.svg" width="23%" height="56" alt="LeetCode"></a>
+  <a href="https://moshe-shtaygrud.com/email/" title="Email moshe@moshe-shtaygrud.com"><img src="./assets/links/email.svg" width="23%" height="56" alt="Email"></a>
+</p>
 
-## My Skill-Set
+<p align="center"><em>“All of us are going to be managers of infinite minds.”</em></p>
 
-### 🛠 Programming languages
-![python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen)
-![java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![cpp](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![js](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+## Hey, I’m Moshe 👋
 
-### 👨🏻‍💻 Web-Stack
-![figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](	https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![nodejs](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+🚀 I’m fascinated by how AI is redefining the limits of what a single engineer can accomplish.<br>
+🎓 Studying **Machine Learning** at Georgia Tech and building AI systems at Citibank.<br>
+⚡ Currently exploring autonomous agents, persistent memory, and the future of human–AI collaboration.
 
-### ⌗ Data-Science
-![pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
-![conda](https://img.shields.io/badge/conda-342B029.svg?&style=for-the-badge&logo=anaconda&logoColor=white)
-![jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
+## My tech stack
 
-### 💻 Other Skills
-![linux](	https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![MacOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-![VScode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-    
-## 🚀 About Me:
+<p align="center">
+  <img src="./assets/stack/languages.svg" width="414" alt="Languages — Python, TypeScript, SQL, JavaScript, Java, C++">
+  <img src="./assets/stack/ai.svg" width="414" alt="AI and agents — OpenAI API, LangGraph, MCP, Google ADK, LangChain, GraphRAG">
+  <img src="./assets/stack/ml.svg" width="414" alt="Machine learning and data — PyTorch, scikit-learn, pandas, NumPy, NetworkX, Streamlit">
+  <img src="./assets/stack/web.svg" width="414" alt="Web and APIs — React, Next.js, Node.js, FastAPI, Flask, Tailwind CSS">
+  <img src="./assets/stack/cloud.svg" width="414" alt="Cloud and databases — PostgreSQL, AWS, Firestore, Google Cloud, Redis, OpenShift">
+  <img src="./assets/stack/tools.svg" width="414" alt="Developer tools — Git, Docker, Linux, Postman, CI/CD, Vercel">
+</p>
 
-- I am currently studying at Georgia Institute of Technology for my Master's Degree in Computer Science.
-- I am a CS 2024 graduate from CUNY Queens College.
-- I am a Full-Stack Developer
-- and, a Finance Enthusiast
+## AI coding tools I use
 
-## Interests
-  - Financial Engineering
-  - Web Development
-  - Automation
+<p align="center">
+  <img src="./assets/stack/coding-tools.svg" width="414" alt="Codex, Devin, v0">
+  <img src="./assets/stack/coding-assistants.svg" width="414" alt="Claude Code, GitHub Copilot">
+</p>
 
-### Problem Solving
-![LeetCode Stats](https://leetcard.jacoblin.cool/mosheking?theme=dark&font=Bubblegum%20Sans&ext=heatmap)
+## Just for fun
 
-
-
-## 🔗 Connect with Me
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mosheshtaygrud/)
-[![Email](https://img.shields.io/badge/Email-146F7A?style=for-the-badge&logoColor=white)](mailto:moshe@moshe-shtaygrud.com?subject=Contact%20from%20GitHub)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/mosheking/)
-  
-### ➕ Here is a random joke that'll make you laugh!
-![Jokes Card](https://readme-jokes.vercel.app/api)
-
+<p align="center">
+  <a href="https://leetcode.com/mosheking/"><img align="middle" width="406" src="https://leetcard.jacoblin.cool/mosheking?theme=catppuccinMocha&amp;font=Inter&amp;ext=heatmap&amp;animation=false" alt="My LeetCode stats and 52-week activity heatmap"></a>
+  <img align="middle" width="406" src="https://readme-jokes.vercel.app/api?bgColor=%231e1e2e&amp;borderColor=%2345475a&amp;qColor=%2385f5e2&amp;aColor=%23cbb8ff&amp;textColor=%23e7ecff&amp;codeColor=%239fd4ff" alt="A random programming joke from README Jokes">
+</p>
